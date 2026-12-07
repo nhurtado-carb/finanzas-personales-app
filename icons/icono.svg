@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Finanzas Personales">
-  <!-- Ícono de Finanzas Personales: barras que crecen y una sola moneda (familia visual Pulpo, sin su mascota) -->
-  <rect width="512" height="512" rx="112" fill="#06382D"/>
-  <rect x="112" y="276" width="72" height="128" rx="18" fill="#45CC92"/>
-  <rect x="220" y="216" width="72" height="188" rx="18" fill="#7FDDB4"/>
-  <rect x="328" y="156" width="72" height="248" rx="18" fill="#E6F4EC"/>
-  <circle cx="364" cy="104" r="34" fill="#FADB3C"/>
+  <!-- Ícono de Finanzas Personales (v13): escudo (seguridad) con una línea ascendente (crecimiento). -->
+  <defs><linearGradient id="escudo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E3A8A"/><stop offset="1" stop-color="#132A5E"/></linearGradient></defs>
+  <rect width="512" height="512" rx="112" fill="#0B1220"/>
+  <path d="M256 70 L410 124 V246 C410 342 346 410 256 444 C166 410 102 342 102 246 V124 Z" fill="url(#escudo)" stroke="#3B82F6" stroke-width="14.0" stroke-linejoin="round"/>
+  <polyline points="166,322 222,268 266,296 340,212" fill="none" stroke="#22C55E" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="296,206 346,206 346,256" fill="none" stroke="#22C55E" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

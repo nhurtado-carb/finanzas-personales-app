@@ -6,33 +6,32 @@
   <title>Finanzas Personales</title>
   <meta name="description" content="Acceso directo a tu aplicación privada de finanzas personales.">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#06382D">
+  <meta name="theme-color" content="#0B1220">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Finanzas">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
   <style>
-    :root { --bg: #eef3f1; --surface: #fff; --border: #d3e2da; --text: #062a22; --muted: #4d6660; --primary: #7148d4; --ink: #06382d; }
-    @media (prefers-color-scheme: dark) { :root { --bg: #0b1512; --surface: #13201c; --border: #24362f; --text: #e6f1ec; --muted: #9db3ab; --primary: #9c7cf0; } }
+    :root { color-scheme: dark; --bg: #0b1220; --surface: #111a2e; --border: #1f2a44; --text: #e5eaf3; --muted: #a9b4c8; --primary: #3b82f6; --ink: #0b1220; }
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); font: 16px/1.5 "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); font: 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
       display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
-    main { width: 100%; max-width: 440px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; box-shadow: 0 1px 2px rgba(6, 42, 34, .06), 0 8px 24px rgba(6, 42, 34, .06); }
+    main { width: 100%; max-width: 440px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 28px 24px; }
     .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
-    .brand img { width: 56px; height: 56px; border-radius: 14px; }
-    h1 { font-size: 22px; margin: 0; }
+    .brand img { width: 56px; height: 56px; border-radius: 12px; }
+    h1 { font-size: 22px; margin: 0; font-weight: 600; }
     p { margin: 0 0 14px; color: var(--muted); }
-    .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border-radius: 12px; border: 0; background: var(--primary); color: #fff; font: inherit; font-weight: 800; text-decoration: none; cursor: pointer; }
+    .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; border-radius: 6px; border: 0; background: var(--primary); color: #fff; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
     .btn:focus-visible, select:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
     h2 { font-size: 15px; margin: 22px 0 8px; }
     ol { margin: 0; padding-left: 20px; color: var(--muted); }
     li { margin: 4px 0; }
     label { display: block; font-size: 14px; font-weight: 700; margin: 18px 0 6px; }
-    select { width: 100%; min-height: 44px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; padding: 0 12px; }
+    select { width: 100%; min-height: 44px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; padding: 0 12px; }
     .note { font-size: 13px; margin-top: 18px; }
     #redirecting { display: none; text-align: center; }
     .standalone #redirecting { display: block; }
